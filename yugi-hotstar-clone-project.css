@@ -1,0 +1,415 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing: border-box;
+
+}
+body{
+    background-color: black;
+}
+.entire-content{
+    width:100px;
+    height:100vh;
+    /* display:flex; */
+
+}
+nav{
+    /* width:max-content; */
+    width:100px;
+    height:98vh;
+    position: fixed;
+    bottom:0px;
+
+}
+
+.hotstar-logo{
+    width:96px;
+    height:73px;
+    /* margin:auto; */
+}
+.logo-container{
+    width:83px;
+    height:73px;
+    margin:auto;
+    text-align:center;
+
+
+}
+.logo-img{
+    width:51px;
+    height:37px;
+    
+    
+}
+.subcribe-btn{
+    margin:auto;
+    
+}
+button{
+    margin:auto;
+    width:83px;
+    height:24px;
+    border:none;
+
+    /* text-align:center; */
+    background-color:#28241F;
+    color:#D2B16B;
+    border-radius:15px;
+
+}
+.side-navbar{
+    width:96px;
+    height:496px;
+    display:flex;
+    /* .nav-data{
+        /* display: none; */
+    } *//* .side-navbar:hover .nav-data{
+    display:flex;
+    flex-direction: column;
+
+
+} */
+
+.icons{
+    width:96px;
+    height:52px;
+    /* border:1px solid black; */
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+}
+.popcorn,.categories{
+    width:20px;
+    height:20px;
+}
+.categories{
+    color:white;
+}
+.nav-data{
+    
+    display:none;
+
+}
+
+.symbols{
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    margin-left: 30px;
+    color:white;
+}
+.side-navbar:hover .nav-data{
+    
+        display:block;
+        display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    color: rgb(255, 255, 255);
+    margin: 10px;
+    position:absolute;
+     /* width:96px; */
+    height:475px;
+    margin-left:60px;
+    background-image: linear-gradient(to right, #000, #00000098, transparent);
+    animation:yugi 0.5s;
+    animation-timing-function: ease;
+
+}
+@keyframes yugi{
+    from{
+         opacity: 0;
+          transform: translateX(-20px);
+
+    }
+    to{
+         opacity: 1;
+          transform: translateX(0px);
+
+    }
+}
+@media (min-width:201px) and (max-width:449px){
+    nav{
+        display:flex;
+        flex-direction:row;
+    
+        position:fixed;
+        bottom: 0px;
+    }
+    .side-navbar{
+        width:100%;
+        height:50px;
+        display:flex;
+        justify-content: space-evenly;
+        position:fixed;
+        bottom: 0px;
+
+    }
+    .symbols{
+        width:100%;
+        height:100px;
+        display:flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        color:white;
+
+    }
+    .nav-data{
+        width:100%;
+        height: 50px;
+        display:flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        font-size: xx-small;
+        color:white;
+
+    }
+}
+@media (min-width:451px) and (max-width:849px){
+     nav{
+        display:flex;
+        flex-direction:row;
+    
+        position:fixed;
+        bottom: 0px;
+    }
+    .side-navbar{
+        width:100%;
+        height:10%;
+        display:flex;
+        justify-content: space-evenly;
+        position:fixed;
+        bottom: 0px;
+
+    }
+    .symbols{
+        width:100%;
+        height:10%;
+        display:flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+
+    }
+
+}
+.main-content{
+    width:100%;
+    display:flex;
+    
+    
+}
+.advertiser{
+    color:green;
+    width:592px;
+    height: 252px;
+    /* background-image:url("https://shifu.hotstarext.com/SOURCE/VOD/cd-2025-08-06/SalakaarDTD_Spon_BB_W-5941d8aa-b3dc-4153-8e1f-331f7a47d707.jpg"); */
+    object-fit:fill;
+    margin:auto;
+    
+}
+.advertiser-img{
+    width:100%;
+    height:100%;
+    
+}
+.advertisement-data{
+    width:400px;
+    height:252px;
+    margin-left:15px;
+    
+
+    display:inline-block;
+    
+
+}
+.small-hotstar-logo{
+    width:40px;
+    height:40px;
+    
+    
+}
+.small-hotstar-logo-img{
+    width:100%;
+    height:100%;
+}
+.trailer-btn{
+    width:114px;
+    height:40px;
+    background-color: #252833;
+    color:white;
+    margin-top:80px;
+
+}
+.trailer-btn:hover{
+    background-color: white;
+    color:#252833;
+    
+}
+.video-container{
+    width:90%;
+    height:100vh;
+    margin:auto;
+}
+video{
+    width:1100px;
+    
+
+    
+    margin:auto;
+
+}
+.above-text{
+    /* color:white; */
+    position: relative;
+    bottom:400px;
+   
+  width: 1050px;
+  height: 70vh; 
+  /* z-index: 1; */
+   /* put text above the video */
+  color: white;
+  display: flex;
+  /* justify-content: center; */
+  align-items: center;
+  line-height: 2em;
+  margin-left:50px;
+  /* padding: 20px; */
+  /* background: rgba(0, 0, 0, 0.4); */
+}
+.cards-align{
+
+    display:flex;
+    justify-content:flex-start;
+    gap:20px;
+    padding-left:50px;
+
+}
+.card,.hover-card{
+    width:176px;
+    height:235px;
+}
+.card-img{
+    width:100%;
+    height:100%;
+    border-radius: 10px;
+    object-fit: cover;
+
+
+}
+.hover-card{
+    display:none;
+    animation-name:satish;
+    animation-duration:1s;
+    animation-timing-function:  ease;
+    animation-fill-mode: forwards;
+
+    
+
+}
+@keyframes satish{
+    from{
+        transform:scale(1)
+    }
+    to{
+        transform:scale(1.2)
+    }
+}
+.touch:hover{
+    .card{
+        display:none;
+        
+    }
+    .hover-card{
+        display:block;
+       }
+   
+}
+
+.card-img1{
+    width:100%;
+    height:50%;
+    object-fit: cover;
+    border-radius:10px;
+    background-image:linear-gradient(to top, rgb(161, 149, 149)10%, transparent 100%)
+}
+.hover-card-data{
+    padding:10px 5px;
+    text-align:left;
+    color:white;
+   background-image: linear-gradient(to top,rgb(109, 105, 105)70%);
+   border-radius: 10px;
+
+
+}
+.hover-card-data p{
+    margin:5px 0;
+}
+.Watch-now-btn{
+    width:50%;
+    height:15px;
+    border-radius: 10px;
+    color:black;
+    background-color:white;
+    text-align: center;
+
+}
+.plus-btn{
+    width:30%;
+    height:15px;
+    color:black;
+    background-color: white;
+    /* text-align:center; */
+}
+.language-card{
+    width:273px;
+    height:153px;
+    border-radius:5px;
+    margin-left:30px;
+    /* animation: satish1 1s ease forwards; */
+}
+.language-card-img{
+    width:100%;
+    height:100%;
+    object-fit: cover;
+     border-radius: 5px;
+}
+.language-card:hover{
+     animation: satish1 1s ease forwards;
+    
+    
+
+}
+@keyframes satish1{
+        from{
+            transform:scale(1)
+        }
+        to{
+            transform:scale(1.1)
+        }
+    }
+    footer{
+        margin-top:50px;
+        margin-left:80px;
+        display: flex;
+    }
+    .footer-first-div{
+        width:250px;
+        height:100px;
+        display:flex;
+        flex-direction: column;
+        justify-content: space-around;
+
+    }
+    .footer-logos{
+        width:32px;
+        height:32px;
+    }
+    .footer-second-div{
+        width:500px;
+        height:50px;
+        margin:100px;
+    }

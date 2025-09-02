@@ -1,0 +1,1102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jio hotstar</title>
+    <link rel="stylesheet" href="yugi-hotstar-clone-project.css" />
+  </head>
+  <body>
+    <section style="width: 1200px; display: flex">
+      <nav>
+        <div class="hotstar-logo">
+          <div class="logo-container">
+            <img
+              class="logo-img"
+              src="https://img.hotstar.com/image/upload/v1737554969/web-assets/prod/images/rebrand/logo.png"
+              alt="hotstar logo"
+            />
+            <div class="subcribe-btn">
+              <button>subcribe</button>
+            </div>
+          </div>
+        </div>
+        <section class="side-navbar">
+          <div class="symbols">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              fill="currentColor"
+              class="bi bi-house-door-fill"
+              viewBox="0 0 16 16"
+            >
+              <path
+                d="M6.5 14.5v-3.505c0-.245.25-.495.5-.495h2c.25 0 .5.25.5.5v3.5a.5.5 0 0 0 .5.5h4a.5.5 0 0 0 .5-.5v-7a.5.5 0 0 0-.146-.354L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293L8.354 1.146a.5.5 0 0 0-.708 0l-6 6A.5.5 0 0 0 1.5 7.5v7a.5.5 0 0 0 .5.5h4a.5.5 0 0 0 .5-.5"
+              />
+            </svg>
+
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              fill="currentColor"
+              class="bi bi-search"
+              viewBox="0 0 16 16"
+            >
+              <path
+                d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"
+              />
+            </svg>
+
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              fill="currentColor"
+              class="bi bi-tv"
+              viewBox="0 0 16 16"
+            >
+              <path
+                d="M2.5 13.5A.5.5 0 0 1 3 13h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5M13.991 3l.024.001a1.5 1.5 0 0 1 .538.143.76.76 0 0 1 .302.254c.067.1.145.277.145.602v5.991l-.001.024a1.5 1.5 0 0 1-.143.538.76.76 0 0 1-.254.302c-.1.067-.277.145-.602.145H2.009l-.024-.001a1.5 1.5 0 0 1-.538-.143.76.76 0 0 1-.302-.254C1.078 10.502 1 10.325 1 10V4.009l.001-.024a1.5 1.5 0 0 1 .143-.538.76.76 0 0 1 .254-.302C1.498 3.078 1.675 3 2 3zM14 2H2C0 2 0 4 0 4v6c0 2 2 2 2 2h12c2 0 2-2 2-2V4c0-2-2-2-2-2"
+              />
+            </svg>
+
+            <img class="popcorn" src="./pop.jpg" alt="" />
+
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              fill="currentColor"
+              class="bi bi-person-walking"
+              viewBox="0 0 16 16"
+            >
+              <path
+                d="M9.5 1.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0M6.44 3.752A.75.75 0 0 1 7 3.5h1.445c.742 0 1.32.643 1.243 1.38l-.43 4.083a1.8 1.8 0 0 1-.088.395l-.318.906.213.242a.8.8 0 0 1 .114.175l2 4.25a.75.75 0 1 1-1.357.638l-1.956-4.154-1.68-1.921A.75.75 0 0 1 6 8.96l.138-2.613-.435.489-.464 2.786a.75.75 0 1 1-1.48-.246l.5-3a.75.75 0 0 1 .18-.375l2-2.25Z"
+              />
+              <path
+                d="M6.25 11.745v-1.418l1.204 1.375.261.524a.8.8 0 0 1-.12.231l-2.5 3.25a.75.75 0 1 1-1.19-.914zm4.22-4.215-.494-.494.205-1.843.006-.067 1.124 1.124h1.44a.75.75 0 0 1 0 1.5H11a.75.75 0 0 1-.531-.22Z"
+              />
+            </svg>
+
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              fill="currentColor"
+              class="bi bi-camera-video"
+              viewBox="0 0 16 16"
+            >
+              <path
+                fill-rule="evenodd"
+                d="M0 5a2 2 0 0 1 2-2h7.5a2 2 0 0 1 1.983 1.738l3.11-1.382A1 1 0 0 1 16 4.269v7.462a1 1 0 0 1-1.406.913l-3.111-1.382A2 2 0 0 1 9.5 13H2a2 2 0 0 1-2-2zm11.5 5.175 3.5 1.556V4.269l-3.5 1.556zM2 4a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h7.5a1 1 0 0 0 1-1V5a1 1 0 0 0-1-1z"
+              />
+            </svg>
+
+            <!-- <svg
+              class="categories"
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 640 640"
+            >
+              <path
+                d="M104 112C90.7 112 80 122.7 80 136L80 184C80 197.3 90.7 208 104 208L152 208C165.3 208 176 197.3 176 184L176 136C176 122.7 165.3 112 152 112L104 112zM256 128C238.3 128 224 142.3 224 160C224 177.7 238.3 192 256 192L544 192C561.7 192 576 177.7 576 160C576 142.3 561.7 128 544 128L256 128zM256 288C238.3 288 224 302.3 224 320C224 337.7 238.3 352 256 352L544 352C561.7 352 576 337.7 576 320C576 302.3 561.7 288 544 288L256 288zM256 448C238.3 448 224 462.3 224 480C224 497.7 238.3 512 256 512L544 512C561.7 512 576 497.7 576 480C576 462.3 561.7 448 544 448L256 448zM80 296L80 344C80 357.3 90.7 368 104 368L152 368C165.3 368 176 357.3 176 344L176 296C176 282.7 165.3 272 152 272L104 272C90.7 272 80 282.7 80 296zM104 432C90.7 432 80 442.7 80 456L80 504C80 517.3 90.7 528 104 528L152 528C165.3 528 176 517.3 176 504L176 456C176 442.7 165.3 432 152 432L104 432z"
+              />
+            </svg> -->
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              fill="currentColor"
+              class="bi bi-box-fill"
+              viewBox="0 0 16 16"
+            >
+              <path
+                fill-rule="evenodd"
+                d="M15.528 2.973a.75.75 0 0 1 .472.696v8.662a.75.75 0 0 1-.472.696l-7.25 2.9a.75.75 0 0 1-.557 0l-7.25-2.9A.75.75 0 0 1 0 12.331V3.669a.75.75 0 0 1 .471-.696L7.443.184l.004-.001.274-.11a.75.75 0 0 1 .558 0l.274.11.004.001zm-1.374.527L8 5.962 1.846 3.5 1 3.839v.4l6.5 2.6v7.922l.5.2.5-.2V6.84l6.5-2.6v-.4l-.846-.339Z"
+              />
+            </svg>
+
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              fill="currentColor"
+              class="bi bi-person-circle"
+              viewBox="0 0 16 16"
+            >
+              <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0" />
+              <path
+                fill-rule="evenodd"
+                d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1"
+              />
+            </svg>
+          </div>
+          <div class="nav-data">
+            <p>Home</p>
+            <p>Search</p>
+            <p>TV</p>
+            <p>Movies</p>
+            <p>Sports</p>
+            <p>Sparks</p>
+            <p>Categories</p>
+            <p>My space</p>
+          </div>
+        </section>
+      </nav>
+
+      <!-- vertical -->
+      <section style="display: flex; flex-direction: column; margin: auto">
+        <section class="main-content">
+          <div class="advertiser">
+            <img
+              class="advertiser-img"
+              src="https://shifu.hotstarext.com/SOURCE/VOD/cd-2025-08-08/BiggBoss19HindiREV_BB_W-8446b562-512e-4958-8778-1cbf1985468a.jpg"
+              alt=""
+            />
+          </div>
+          <div class="advertisement-data">
+            <div class="small-hotstar-logo">
+              <img
+                class="small-hotstar-logo-img"
+                src="https://brand-img1.hotstarext.com/image/upload/v1739279601/YR/Growth_120x120_Square_Logo.png"
+                alt="small-hotstar-logo"
+              />
+            </div>
+            <div
+              style="
+                display: flex;
+                flex-direction: column;
+
+                height: max-content;
+              "
+            >
+              <p style="color: white; font-size: medium">Big Boss S19</p>
+              <p style="color: gray; font-size: medium">
+                Streaming From The Aug24
+              </p>
+            </div>
+            <h3 style="color: white">
+              Grawalon Ki Sarkar Takes Charge In The Wildest Bigg Boss Yet
+            </h3>
+            <button class="trailer-btn">Trailor</button>
+          </div>
+        </section>
+        <!-- video -->
+        <section>
+          <section class="video-container">
+            <video
+              src="./WAR 2 Official Trailer _ Telugu _ Hrithik Roshan, NTR, Kiara Advani, Ayan Mukerji _ YRF Spy Universe.mp4"
+              autoplay
+              loop
+              muted
+              playsinline
+            ></video>
+            <div class="above-text">
+              <div>
+                <p>WAR2</p>
+                <a
+                  href="https://tse1.mm.bing.net/th/id/OIP.nftQIliOxhf7pXM9fWy_NwHaEK?pid=Api&P=0&h=180"
+                  >Newly Added</a
+                >
+                <p>2025. U/A16+.1h33m.2Language</p>
+                <p>
+                  From director Lorem, ipsum dolor sit amet consectetur
+                  adipisicing elit. Eligendi itaque et adipisci, .
+                </p>
+                <p>Action |Thriller |Drama |Spy</p>
+                <button id="subscribe-btn">Watch Now</button>
+              </div>
+            </div>
+          </section>
+        </section>
+        <!-- cards -->
+        <h1 style="color: white; font-size: 2em; margin: 20px 50px">
+          Drama Movies
+        </h1>
+        <div style="margin: auto">
+          <section class="cards-align">
+            <div class="touch">
+              <div class="card">
+                <img
+                  class="card-img"
+                  src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/1064/1711448551064-v"
+                  alt="lover"
+                />
+              </div>
+              <div class="hover-card">
+                <div>
+                  <img
+                    class="card-img1"
+                    src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/5347/1710554605347-i"
+                    alt="lover-hover-img"
+                  />
+                </div>
+                <div class="hover-card-data">
+                  <div style="margin: auto">
+                    <button class="Watch-now-btn">Watch Now</button>
+                    <button class="plus-btn">+</button>
+                  </div>
+                  <span style="font-size:x-small; color: white"
+                    >2024 . U/A 16 . 2h15m</span
+                  >
+                  <p
+                    style="
+                      font-size:xx-small;
+                      color: white;
+                      justify-content: center;
+                    "
+                  >
+                    Caught in the throes of his inner turmoil, Arun's long term
+                    relationship with Divya is put to test. Can they weather the
+                    storm or will choose to part ways?
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!-- card2 -->
+            <div class="touch">
+              <div class="card">
+                <img
+                  class="card-img"
+                  src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/6241/1296241-v-757c5ceacbfa"
+                  alt="vikram"
+                />
+              </div>
+              <div class="hover-card">
+                <div>
+                  <img
+                    class="card-img1"
+                    src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/1344/1441344-i-58ab1747766a"
+                    alt="vikram-hover-img"
+                  />
+                </div>
+                <div class="hover-card-data">
+                  <div style="margin: auto">
+                    <button class="Watch-now-btn">Watch Now</button>
+                    <button class="plus-btn">+</button>
+                  </div>
+                  <span style="font-size: x-small; color: white"
+                    >2022 . U/A 16 . 2h15m</span
+                  >
+                  <p
+                    style="
+                      font-size:xx-small;
+                      color: white;
+                      justify-content: center;
+                    "
+                  >
+                    A covert investigation changes its course when special
+                    officer Amar encounters an unrelenting Vikram and his
+                    pursuit to take down a notorious drug cartel.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!-- card3 -->
+            <div class="touch">
+              <div class="card">
+                <img
+                  class="card-img"
+                  src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/5080/1748279365080-v"
+                  alt="family-tourism"
+                />
+              </div>
+              <div class="hover-card">
+                <div>
+                  <img
+                    class="card-img1"
+                    src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/6127/1748278606127-i"
+                    alt="family-tourism-hover-img"
+                  />
+                </div>
+                <div class="hover-card-data">
+                  <div style="margin: auto">
+                    <button class="Watch-now-btn">Watch Now</button>
+                    <button class="plus-btn">+</button>
+                  </div>
+                  <span style="font-size: x-small; color: white"
+                    >2025 . U/A 16 . 2h6m</span
+                  >
+                  <p
+                    style="
+                      font-size: xx-small;
+                      color: white;
+                      justify-content: center;
+                    "
+                  >
+                    Seeking refuge in Tamil Nadu, Das and his family face tough
+                    trials. However, through acts of kindness, they find the
+                    home and hope they never imagined.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!-- card4 -->
+            <div class="touch">
+              <div class="card">
+                <img
+                  class="card-img"
+                  src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/8818/1648818-v-7ddad81eaaa4"
+                  alt="jeo"
+                />
+              </div>
+              <div class="hover-card">
+                <div>
+                  <img
+                    class="card-img1"
+                    src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/7915/1647915-i-6aa87a46937c"
+                    alt="jeo-hover-img"
+                  />
+                </div>
+                <div class="hover-card-data">
+                  <div style="margin: auto">
+                    <button class="Watch-now-btn">Watch Now</button>
+                    <button class="plus-btn">+</button>
+                  </div>
+                  <span style="font-size: x-small; color: white"
+                    >2023 . U/A 16 . 2h15m</span
+                  >
+                  <p
+                    style="
+                      font-size: xx-small;
+                      color: white;
+                      justify-content: center;
+                    "
+                  >
+                    Joe, who is reeling from a heartbreak by his college
+                    sweetheart, reluctantly enters an arranged marriage. What
+                    surprises await in this new chapter for him?
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!-- card5 -->
+            <div class="touch">
+              <div class="card">
+                <img
+                  class="card-img"
+                  src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/663/1747852150663-v"
+                  alt="heartbeat"
+                />
+              </div>
+              <div class="hover-card">
+                <div>
+                  <img
+                    class="card-img1"
+                    src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/6145/1747850756145-i"
+                    alt="heartbeat-hover-img"
+                  />
+                </div>
+                <div class="hover-card-data">
+                  <div style="margin: auto">
+                    <button class="Watch-now-btn">Watch Now</button>
+                    <button class="plus-btn">+</button>
+                  </div>
+                  <span style="font-size: x-small; color: white"
+                    >2022 . U/A 16 . 2h15m</span
+                  >
+                  <p
+                    style="
+                      font-size:xx-small;
+                      color: white;
+                      justify-content: center;
+                    "
+                  >
+                    Reena has become Reena 2.0, Radhi has embraced a new
+                    full-time role, and new interns have joined RK
+                    Multispeciality to bring fresh rhythm and beats to the
+                    hospital.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!-- card-6 -->
+            <div class="touch">
+              <div class="card">
+                <img
+                  class="card-img"
+                  src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/5526/1753445385526-v"
+                  alt="skanda"
+                />
+              </div>
+              <div class="hover-card">
+                <div>
+                  <img
+                    class="card-img1"
+                    src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/2320/1753446542320-i"
+                    alt="skanda-hover-img"
+                  />
+                </div>
+                <div class="hover-card-data">
+                  <div style="margin: auto">
+                    <button class="Watch-now-btn">Watch Now</button>
+                    <button class="plus-btn">+</button>
+                  </div>
+                  <span style="font-size:x-small; color: white"
+                    >2022 . U/A 16 . 2h15m</span
+                  >
+                  <p
+                    style="
+                      font-size: xx-small;
+                      color: white;
+                      justify-content: center;
+                    "
+                  >
+                    A headstrong Ram challenges the two influential CMs for a
+                    personal vendetta. Will this daring move bring about the
+                    reckoning he seeks?
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+        <!-- 2row-cards -->
+        <h1 style="color: white; font-size: 2em; margin: 20px 50px">
+          Thriller Tales
+        </h1>
+        <div style="margin: auto">
+          <section class="cards-align">
+            <div class="touch">
+              <div class="card">
+                <img
+                  class="card-img"
+                  src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/7074/1754201997074-v"
+                  alt="dna"
+                />
+              </div>
+              <div class="hover-card">
+                <div>
+                  <img
+                    class="card-img1"
+                    src="https://img.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/2248/1753187282248-i"
+                    alt="dna-hover-img"
+                  />
+                </div>
+                <div class="hover-card-data">
+                  <div style="margin: auto">
+                    <button class="Watch-now-btn">Watch Now</button>
+                    <button class="plus-btn">+</button>
+                  </div>
+                  <span style="font-size:x-small; color: white"
+                    >2025 . U/A 16 . 2h15m</span
+                  >
+                  <p
+                    style="
+                      font-size: xx-small;
+                      color: white;
+                      justify-content: center;
+                    "
+                  >
+                    Bound by love and loss, Anand and Divya cherish their new
+                    parenthood. However, a shadow of doubt over their newborn
+                    triggers a frantic search for answers.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!-- card2 -->
+            <div class="touch">
+              <div class="card">
+                <img
+                  class="card-img"
+                  src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/2463/1602463-v-8bb6378f5d07"
+                  alt="king of kotha"
+                />
+              </div>
+              <div class="hover-card">
+                <div>
+                  <img
+                    class="card-img1"
+                    src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/7372/1707127777372-i"
+                    alt="king-of-kotha-hover-img"
+                  />
+                </div>
+                <div class="hover-card-data">
+                  <div style="margin: auto">
+                    <button class="Watch-now-btn">Watch Now</button>
+                    <button class="plus-btn">+</button>
+                  </div>
+                  <span style="font-size:x-small; color: white"
+                    >2022 . U/A 16 . 2h15m</span
+                  >
+                  <p
+                    style="
+                      font-size: xx-small;
+                      color: white;
+                      justify-content: center;
+                    "
+                  >
+                    In the ominous village of Kotha, 'King' Raju makes a
+                    comeback with a cop's aid. Challenging Kannan's rule, he
+                    ignites a showdown of power and retribution.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!-- card3 -->
+            <div class="touch">
+              <div class="card">
+                <img
+                  class="card-img"
+                  src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/6310/1755107996310-v"
+                  alt="salakar"
+                />
+              </div>
+              <div class="hover-card">
+                <div>
+                  <img
+                    class="card-img1"
+                    src="https://img10.hotstar.com/image/upload/f_auto/sources/r1/cms/prod/1925/1755102501925-t"
+                    alt="salakaar-hover-img"
+                  />
+                </div>
+                <div class="hover-card-data">
+                  <div style="margin: auto">
+                    <button class="Watch-now-btn">Watch Now</button>
+                    <button class="plus-btn">+</button>
+                  </div>
+                  <span style="font-size:x-small; color: white"
+                    >2025 . U/A 16 . 2h6m</span
+                  >
+                  <p
+                    style="
+                      font-size: xx-small;
+                      color: white;
+                      justify-content: center;
+                    "
+                  >
+                    When an undercover agent discovers a plan involving a
+                    nuclear weapon, a battle-hardened spymaster must revisit his
+                    clandestine history to thwart a catastrophe.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!-- card4 -->
+            <div class="touch">
+              <div class="card">
+                <img
+                  class="card-img"
+                  src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/2610/1745489902610-v"
+                  alt="touch me not"
+                />
+              </div>
+              <div class="hover-card">
+                <div>
+                  <img
+                    class="card-img1"
+                    src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/4524/1745491054524-i"
+                    alt=" touch me not-hover-img"
+                  />
+                </div>
+                <div class="hover-card-data">
+                  <div style="margin: auto">
+                    <button class="Watch-now-btn">Watch Now</button>
+                    <button class="plus-btn">+</button>
+                  </div>
+                  <span style="font-size:x-small; color: white"
+                    >2024 . U/A 16 . 2h15m</span
+                  >
+                  <p
+                    style="
+                      font-size: xx-small;
+                      color: white;
+                      justify-content: center;
+                    "
+                  >
+                    A young man with a supernatural power of touch forms a team
+                    to crack complicated cases. What they do not know is that a
+                    mysterious killer is stalking them.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!-- card5 -->
+            <div class="touch">
+              <div class="card">
+                <img
+                  class="card-img"
+                  src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/2975/1642975-v-70aa4742a63e"
+                  alt="mangalavaram"
+                />
+              </div>
+              <div class="hover-card">
+                <div>
+                  <img
+                    class="card-img1"
+                    src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/2977/1642977-i-6a5b70988cfb"
+                    alt="mangalavaram-hover-img"
+                  />
+                </div>
+                <div class="hover-card-data">
+                  <div style="margin: auto">
+                    <button class="Watch-now-btn">Watch Now</button>
+                    <button class="plus-btn">+</button>
+                  </div>
+                  <span style="font-size:x-small; color: white"
+                    >2023 . U/A 16 . 2h15m</span
+                  >
+                  <p
+                    style="
+                      font-size: xx-small;
+                      color: white;
+                      justify-content: center;
+                    "
+                  >
+                    In a village plagued by deaths, SI Maya grapples with
+                    superstition and the spirit of a mysterious girl. Can she
+                    unravel the puzzle and save the community?
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!-- card-6 -->
+            <div class="touch">
+              <div class="card">
+                <img
+                  class="card-img"
+                  src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/4771/1727118204771-v"
+                  alt="kill"
+                />
+              </div>
+              <div class="hover-card">
+                <div>
+                  <img
+                    class="card-img1"
+                    src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/8303/1725024558303-i"
+                    alt="kill-hover-img"
+                  />
+                </div>
+                <div class="hover-card-data">
+                  <div style="margin: auto">
+                    <button class="Watch-now-btn">Watch Now</button>
+                    <button class="plus-btn">+</button>
+                  </div>
+                  <span style="font-size:x-small; color: white"
+                    >2024 . U/A 16 . 2h15m</span
+                  >
+                  <p
+                    style="
+                      font-size: xx-small;
+                      color: white;
+                      justify-content: center;
+                    "
+                  >
+                    A New Delhi-bound train turns hell on wheels when NSG
+                    commando Amrit goes head-to-head with an army of
+                    knife-wielding thieves.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+        <!-- row3-cards -->
+        <h1 style="color: white; font-size: 2em; margin: 20px 50px">
+          Entertainment All-Rounders
+        </h1>
+        <div style="margin: auto">
+          <section class="cards-align">
+            <div class="touch">
+              <div class="card">
+                <img
+                  class="card-img"
+                  src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/5784/1475784-v-ecca1f9cda96"
+                  alt="balayya"
+                />
+              </div>
+              <div class="hover-card">
+                <div>
+                  <img
+                    class="card-img1"
+                    src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/2421/1707210632421-i"
+                    alt="balayya-hover-img"
+                  />
+                </div>
+                <div class="hover-card-data">
+                  <div style="margin: auto">
+                    <button class="Watch-now-btn">Watch Now</button>
+                    <button class="plus-btn">+</button>
+                  </div>
+                  <span style="font-size: x-small; color: white"
+                    >2023 . U/A 16 . 2h49m</span
+                  >
+                  <p
+                    style="
+                      font-size: xx-small;
+                      color: white;
+                      justify-content: center;
+                    "
+                  >
+                    Jai's reunion with his long-lost influential father Veera
+                    gets chaotic when the latter's past returns to haunt him.
+                    How will Jai save Veera from his ill-fate?
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!-- card2 -->
+            <div class="touch">
+              <div class="card">
+                <img
+                  class="card-img"
+                  src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/9913/1710929839913-v"
+                  alt="chichhore"
+                />
+              </div>
+              <div class="hover-card">
+                <div>
+                  <img
+                    class="card-img1"
+                    src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/4303/1721624124303-i"
+                    alt="chichhore-hover-img"
+                  />
+                </div>
+                <div class="hover-card-data">
+                  <div style="margin: auto">
+                    <button class="Watch-now-btn">Watch Now</button>
+                    <button class="plus-btn">+</button>
+                  </div>
+                  <span style="font-size:x-small; color: white"
+                    >2019 . U/A 16 . 2h23m</span
+                  >
+                  <p
+                    style="
+                      font-size: xx-small;
+                      color: white;
+                      justify-content: center;
+                    "
+                  >
+                    Divided by time, united by a tragic incident. In a
+                    bittersweet reunion, seven middle-aged friends take a walk
+                    down the memory lane at the least expected place.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!-- card3 -->
+            <div class="touch">
+              <div class="card">
+                <img
+                  class="card-img"
+                  src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/4822/1710929624822-v"
+                  alt="super30"
+                />
+              </div>
+              <div class="hover-card">
+                <div>
+                  <img
+                    class="card-img1"
+                    src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/8860/1721199878860-i"
+                    alt="super30-hover-img"
+                  />
+                </div>
+                <div class="hover-card-data">
+                  <div style="margin: auto">
+                    <button class="Watch-now-btn">Watch Now</button>
+                    <button class="plus-btn">+</button>
+                  </div>
+                  <span style="font-size: x-small; color: white"
+                    >2019 . U/A 16 . 2h33m</span
+                  >
+                  <p
+                    style="
+                      font-size: xx-small;
+                      color: white;
+                      justify-content: center;
+                    "
+                  >
+                    Based on the life of ace mathematician Anand Kumar, who
+                    trained 30 underprivileged students to crack one of the
+                    toughest entrance exams in India - IIT.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!-- card4 -->
+            <div class="touch">
+              <div class="card">
+                <img
+                  class="card-img"
+                  src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/7391/1357391-v-c98fe14c7295"
+                  alt="tammanna"
+                />
+              </div>
+              <div class="hover-card">
+                <div>
+                  <img
+                    class="card-img1"
+                    src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/7731/1577731-i-bb0b00ef0e82"
+                    alt=" tammana-hover-img"
+                  />
+                </div>
+                <div class="hover-card-data">
+                  <div style="margin: auto">
+                    <button class="Watch-now-btn">Watch Now</button>
+                    <button class="plus-btn">+</button>
+                  </div>
+                  <span style="font-size:x-small; color: white"
+                    >2022 . U/A 16 . 1h47m</span
+                  >
+                  <p
+                    style="
+                      font-size: xx-small;
+                      color: white;
+                      justify-content: center;
+                    "
+                  >
+                    A first-of-its-kind for her village, Babli takes up a
+                    bouncer's job to win over her love, leading to a series of
+                    funny and heart-warming events.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!-- card5 -->
+            <div class="touch">
+              <div class="card">
+                <img
+                  class="card-img"
+                  src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/948/1714043640948-v"
+                  alt="arjunreddy"
+                />
+              </div>
+              <div class="hover-card">
+                <div>
+                  <img
+                    class="card-img1"
+                    src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/4541/1718963314541-i"
+                    alt="arjunreddy-hover-img"
+                  />
+                </div>
+                <div class="hover-card-data">
+                  <div style="margin: auto">
+                    <button class="Watch-now-btn">Watch Now</button>
+                    <button class="plus-btn">+</button>
+                  </div>
+                  <span style="font-size: x-small; color: white"
+                    >2017 . U/A 16 . 2h42m</span
+                  >
+                  <p
+                    style="
+                      font-size: xx-small;
+                      color: white;
+                      justify-content: center;
+                    "
+                  >
+                    A short-tempered yet brilliant young medical surgeon
+                    immerses himself in drugs and alcohol when his lady-love is
+                    forced to marry someone else.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <!-- card-6 -->
+            <div class="touch">
+              <div class="card">
+                <img
+                  class="card-img"
+                  src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/1290/1713424931290-v"
+                  alt="the bigg bull"
+                />
+              </div>
+              <div class="hover-card">
+                <div>
+                  <img
+                    class="card-img1"
+                    src="https://img.hotstar.com/image/upload/f_auto,q_90,w_384/sources/r1/cms/prod/2035/1721796222035-i"
+                    alt="the big bull-hover-img"
+                  />
+                </div>
+                <div class="hover-card-data">
+                  <div style="margin: auto">
+                    <button class="Watch-now-btn">Watch Now</button>
+                    <button class="plus-btn">+</button>
+                  </div>
+                  <span style="font-size: x-small; color: white"
+                    >2021 . U/A 16 . 2h33m</span
+                  >
+                  <p
+                    style="
+                      font-size: xx-small;
+                      color: white;
+                      justify-content: center;
+                    "
+                  >
+                    During the late '80s, Hemant Shah, the man with the Midas
+                    touch, pulled off the biggest hustle that shook India's
+                    financial fabric. Inspired by true events.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+        <!-- languages -->
+        <h1 style="color: white; font-size: 2em; margin: 20px 50px">
+          Popular Languages
+        </h1>
+        <section>
+          <div style="display: flex; justify-content: space-around">
+            <div class="language-card">
+              <img
+                class="language-card-img"
+                src="https://img.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/6661/1526661-a-00b818b5bc0e"
+                alt="hindi"
+              />
+            </div>
+            <div class="language-card">
+              <img
+                class="language-card-img"
+                src="https://img.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/6660/1526660-a-afdd1ecfd8ae"
+                alt="english"
+              />
+            </div>
+            <div class="language-card">
+              <img
+                class="language-card-img"
+                src="https://img.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/6682/1526682-a-fd4e220ba563"
+                alt="tamil"
+              />
+            </div>
+            <div class="language-card">
+              <img
+                class="language-card-img"
+                src="https://img.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/6685/1526685-a-5f5995a53f61"
+                alt="telugu"
+              />
+            </div>
+          </div>
+        </section>
+        <!-- popular genres -->
+        <h1 style="color: white; font-size: 2em; margin: 20px 50px">
+          Popular Genres
+        </h1>
+        <section>
+          <div style="display: flex; justify-content: space-around">
+            <div class="language-card">
+              <img
+                class="language-card-img"
+                src="https://img.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/1112/1750239101112-a"
+                alt="romances"
+              />
+            </div>
+            <div class="language-card">
+              <img
+                class="language-card-img"
+                src="https://img.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/5285/1535285-a-88035ca1ae69"
+                alt="drama"
+              />
+            </div>
+            <div class="language-card">
+              <img
+                class="language-card-img"
+                src="https://img.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/5284/1535284-a-656c6b45a905"
+                alt="family"
+              />
+            </div>
+            <div class="language-card">
+              <img
+                class="language-card-img"
+                src="https://img.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/5264/1535264-a-9e7871687c76"
+                alt="reality"
+              />
+            </div>
+          </div>
+        </section>
+        <!-- poppular channel -->
+        <h1 style="color: white; font-size: 2em; margin: 20px 50px">
+          Popular Genres
+        </h1>
+        <section>
+          <div style="display: flex; justify-content: space-around">
+            <div class="language-card">
+              <img
+                class="language-card-img"
+                src="https://img.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/4940/1424940-a-6486777c0aa5"
+                alt="starplus"
+              />
+            </div>
+            <div class="language-card">
+              <img
+                class="language-card-img"
+                src="https://img.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/6331/1739528326331-a"
+                alt="colors"
+              />
+            </div>
+            <div class="language-card">
+              <img
+                class="language-card-img"
+                src="https://img.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/4955/1424955-a-832227cfe913"
+                alt="urdhu"
+              />
+            </div>
+            <div class="language-card">
+              <img
+                class="language-card-img"
+                src="https://img.hotstar.com/image/upload/f_auto,q_90,w_1920/sources/r1/cms/prod/4939/1424939-a-ed900757fe95"
+                alt="starmaaa"
+              />
+            </div>
+          </div>
+        </section>
+        <section>
+          <footer>
+            <div class="footer-first-div">
+              <p style="color:white;font-size: 1.5em;">Company</p>
+              <p style="color:gray;font-size: 1em;">About Us</p>
+              <p style="color:gray;font-size: 1em;">Careers</p>
+            </div>
+             <div class="footer-first-div">
+              <p style="color:white;font-size: 1.5em;">View Website in</p>
+              <p style="color:gray;font-size: 1em;">About Us</p>
+              
+            </div>
+             <div class="footer-first-div">
+              <p style="color:white;font-size: 1.5em;">Need Help?</p>
+              <p style="color:gray;font-size: 1em;">Visit Help Center</p>
+              <p style="color:gray;font-size: 1em;">Share Feedback</p>
+              
+            </div>
+             <div class="footer-first-div">
+              <p style="color:white;font-size: 1.5em;">Connect Us</p>
+              <div style="display:flex; margin-left: 10px;">
+                <div>
+
+                  <img class="footer-logos" src="https://tse1.mm.bing.net/th/id/OIP.7zQuyzU8biTd3JWnz4-BjQHaHa?pid=Api&P=0&h=180" alt="facebook logo">
+                </div>
+                <div>
+
+                  <img class="footer-logos" src="https://up.yimg.com/ib/th/id/OIP.2sCQHLnz7YjsueYw8eZkVAHaHa?pid=Api&rs=1&c=1&qlt=95&w=123&h=123" alt="x">
+                </div>
+              </div>
+              
+            </div>
+
+
+
+
+
+
+          </footer>
+          <section style="display:flex">
+            <div class="footer-second-div">
+              <p style="color:gray">@2025 STAR. All Rights Reserved.</p>
+              <p style="color:gray">Terms of USE Privacy Policy FAQ</p>
+
+            </div>
+            <div style="margin:100px">
+              <img style="width:120px; height:40px" src="https://img.hotstar.com/image/upload/f_auto,q_90,w_256/v1661346101/google-playstore" alt="">
+              <img style="width:120px; height:40px" src="https://img.hotstar.com/image/upload/f_auto,q_90,w_256/v1661346071/ios-appstore" alt="">
+            </div>
+          </section>
+        </section>
+
+
+
+      </section>
+    </section>
+  </body>
+</html>
